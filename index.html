@@ -52,7 +52,7 @@
             border: 2px solid black;
             display: flow-root;
         }
-        
+        /* float left ya right karne se ye content ko apne sath ane ki ijazat de deta hai yani ye inline ban jata hai aur content is ke age aa jata hai. jab bhi hum float property use karte hai to wahan agar img overflow kar raha hai to ye overflow kare ga aur us mein border dein ge to nazar aye ga ke ye overflow kar raha hai. aur is mein hum aik property use karte hai ise overflow se bachanay ke liye wo hum parent class mein use karte hai aur wo prooperty ye hai display: :flow-root; is ko use kar ke hum img ko overflow se bacha sakte hai. ye aik tareka hai jis se hum container ke within elements ko fit kar sakte hai. */
         img{
             float:left;
         }
@@ -61,6 +61,8 @@
             border: 2px solid red;
         }
 
+        /* clear property kisi bhi specific child ya container mein laganay se  ye kahta hai ke mere left ka right koi bhi element float na karein agar hum teen cards mein se second wale par is property ko use karte hai to second wale ke left ya right koi bhi element float nahi kare  ga. hum clear: right; ya clear:left; bhi kar sakte hai clear right kahe ga ke mere right ein koi element float na kare. aur clear left kahe ga ke mere left mein koi element float na kare. aur clear both karne se kahta ke ke mere donon side par left aur right dono side par koi element float na karay. */
+        
         .card:nth-child(3){
             background-color: aqua;
             clear:both;
